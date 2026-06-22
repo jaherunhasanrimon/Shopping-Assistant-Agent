@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "PreToolUse": [
+      {
+        "command": "python3 .agents/scripts/validate_tool_call.py",
+        "matcher": "run_command",
+        "failClosed": true,
+        "timeout": 10
+      }
+    ]
+  }
+}
